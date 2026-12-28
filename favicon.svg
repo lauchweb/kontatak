@@ -1,11 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 40 40">
-  <path d="M8 31V8H31V14H14V31Z"
-        fill="#10243F"/>
-  <path d="M22 22L29 29"
-        stroke="#315C9B"
-        stroke-width="4"
-        stroke-linecap="square"/>
-  <path d="M25 25L33 29L29 33Z"
-        fill="#10243F"/>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 40 40">
+
+  <path
+    d="M8 31V8H31V14H14V31Z"
+    fill="#10243F"/>
+
+  <path
+    d="M22 22L29 29"
+    fill="none"
+    stroke="#315C9B"
+    stroke-width="4"
+    stroke-linecap="round"/>
+
+  <path
+    d="M25 25L33 29L29 33Z"
+    fill="#10243F"
+    stroke="#10243F"
+    stroke-width="1"
+    stroke-linejoin="round"/>
+
 </svg>
