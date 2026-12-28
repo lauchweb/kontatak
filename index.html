@@ -57,18 +57,17 @@
       text-decoration: none;
     }
 
-    a:focus-visible,
-    button:focus-visible {
+    a:focus-visible {
       outline: 2px solid var(--cobalt);
       outline-offset: 5px;
     }
 
-    /* MAIN PAGE */
+    /* PAGE */
 
     .site-shell {
       width: 100%;
       min-height: 100svh;
-      padding: 30px var(--page-padding) 22px;
+      padding: 32px var(--page-padding) 25px;
       display: flex;
       flex-direction: column;
     }
@@ -92,41 +91,29 @@
       letter-spacing: -0.8px;
     }
 
-    /* BAUHAUS MENU */
+    /* GEOMETRIC MENU */
 
     .menu-link {
-      width: 28px;
-      height: 24px;
-      flex: 0 0 28px;
+      width: 34px;
+      height: 34px;
+      flex: 0 0 34px;
       display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      align-items: flex-end;
-      padding: 1px 0;
+      align-items: center;
+      justify-content: center;
     }
 
-    .menu-link span {
+    .menu-icon {
       display: block;
-      height: 3px;
-      background: var(--navy);
-      border-radius: 1px;
-      transition: width 180ms ease;
+      width: 34px;
+      height: 34px;
+      transition: transform 180ms ease;
     }
 
-    .menu-link span:nth-child(1),
-    .menu-link span:nth-child(3) {
-      width: 24px;
+    .menu-link:hover .menu-icon {
+      transform: translate(2px, -2px);
     }
 
-    .menu-link span:nth-child(2) {
-      width: 17px;
-    }
-
-    .menu-link:hover span:nth-child(2) {
-      width: 24px;
-    }
-
-    /* MAIN CONTENT */
+    /* MAIN COMPOSITION */
 
     .home-main {
       flex: 1;
@@ -134,58 +121,61 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: clamp(55px, 9vh, 105px) 0;
+      padding: clamp(65px, 10vh, 115px) 0;
     }
 
     /* LAPTOP */
 
     .laptop {
-      width: min(760px, 100%);
+      width: min(740px, 100%);
       margin: 0 auto;
+      filter: drop-shadow(0 18px 22px rgba(16,36,63,.07));
     }
+
+    /* SCREEN FRAME */
 
     .screen-frame {
       position: relative;
-      padding: 11px 11px 13px;
-      background: #858A83;
-      border: 1px solid #858A83;
-      border-radius: 17px 17px 8px 8px;
-      box-shadow:
-        0 18px 40px rgba(16, 36, 63, 0.09),
-        0 3px 8px rgba(16, 36, 63, 0.06);
+      padding: 8px 8px 10px;
+      background: linear-gradient(
+        135deg,
+        #B9BAB3 0%,
+        #777E79 45%,
+        #A8AAA2 100%
+      );
+      border: 1px solid #92958D;
+      border-radius: 15px 15px 5px 5px;
     }
+
+    /* DISPLAY */
 
     .screen {
       width: 100%;
-      min-height: clamp(310px, 39vw, 430px);
+      aspect-ratio: 1.53 / 1;
+      min-height: 0;
       background: var(--ivory);
       border-radius: 3px;
-      padding: clamp(17px, 3.2vw, 30px);
+      padding: clamp(20px, 3.4vw, 32px);
       display: flex;
       flex-direction: column;
+      overflow: hidden;
     }
 
-    /* SCREEN HEADER
-       Same dimensions and alignment as main header.
-    */
+    /* SCREEN HEADER */
 
     .screen-header .wordmark {
       font-size: var(--header-size);
     }
 
     .screen-header .menu-link {
-      width: 28px;
-      height: 24px;
-      flex-basis: 28px;
+      width: 34px;
+      height: 34px;
+      flex-basis: 34px;
     }
 
-    .screen-header .menu-link span:nth-child(1),
-    .screen-header .menu-link span:nth-child(3) {
-      width: 24px;
-    }
-
-    .screen-header .menu-link span:nth-child(2) {
-      width: 17px;
+    .screen-header .menu-icon {
+      width: 34px;
+      height: 34px;
     }
 
     /* SCREEN CONTENT */
@@ -193,16 +183,16 @@
     .screen-content {
       margin-top: auto;
       margin-bottom: auto;
-      padding: clamp(40px, 6vw, 75px) 0;
+      padding: clamp(25px, 5vw, 55px) 0;
     }
 
     .hero-title {
-      max-width: 540px;
-      margin: 0 0 25px;
+      max-width: 520px;
+      margin: 0 0 23px;
       color: var(--navy);
-      font-size: clamp(17px, 2.1vw, 25px);
+      font-size: clamp(19px, 2.1vw, 25px);
       line-height: 1.35;
-      letter-spacing: -0.6px;
+      letter-spacing: -.65px;
       font-weight: 600;
     }
 
@@ -212,29 +202,27 @@
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 12px;
+      gap: 10px;
     }
 
     .discipline-link {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
+      gap: 10px;
       color: var(--cobalt);
       font-family: monospace;
-      font-size: clamp(11px, 1.15vw, 14px);
+      font-size: clamp(12px, 1.2vw, 14px);
       line-height: 1.5;
       transition: color 160ms ease, transform 160ms ease;
     }
 
     .discipline-link::before {
       content: "";
-      display: block;
       width: 3px;
-      height: 11px;
+      height: 12px;
       flex-shrink: 0;
       border-radius: 2px;
       background: var(--cobalt);
-      transition: height 160ms ease;
     }
 
     .discipline-link:hover {
@@ -242,38 +230,47 @@
       transform: translateX(4px);
     }
 
-    .discipline-link:hover::before {
-      height: 15px;
-    }
-
     /* LAPTOP BASE */
 
     .laptop-base {
       position: relative;
       width: 112%;
-      height: 17px;
+      height: 23px;
       margin: 0 -6%;
       background: linear-gradient(
         180deg,
-        #FAF9F6 0%,
-        #D8D8D0 50%,
-        #A6A79F 100%
+        #F9F9F5 0%,
+        #DADBD3 38%,
+        #B9BAB2 75%,
+        #969991 100%
       );
-      border: 1px solid #B9BAB1;
+      border: 1px solid #B3B5AD;
       border-top: none;
-      border-radius: 0 0 50% 50%;
-      box-shadow: 0 12px 20px rgba(16, 36, 63, 0.10);
+      border-radius: 0 0 48% 48%;
+      box-shadow: 0 9px 15px rgba(16,36,63,.09);
+    }
+
+    .laptop-base::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 37%;
+      width: 26%;
+      height: 5px;
+      background: #BFC0B8;
+      border-radius: 0 0 7px 7px;
     }
 
     .trackpad {
       position: absolute;
-      top: 0;
+      top: 1px;
       left: 39%;
       width: 22%;
-      height: 7px;
-      border: 1px solid #A9AAA2;
+      height: 9px;
+      border: 1px solid #B3B5AD;
       border-top: none;
       border-radius: 0 0 5px 5px;
+      background: rgba(250,249,246,.18);
     }
 
     /* FOOTER */
@@ -282,23 +279,24 @@
       width: 100%;
       padding-top: 15px;
       color: var(--navy);
-      font-size: 11px;
-      line-height: 1.5;
+      font-size: 14px;
+      line-height: 1.6;
+      font-weight: 400;
     }
 
     /* TABLET */
 
     @media (max-width: 900px) {
       .site-shell {
-        padding: 26px 5% 20px;
+        padding: 26px 5% 22px;
       }
 
       .laptop {
-        width: 92%;
+        width: 94%;
       }
 
       .screen {
-        min-height: 340px;
+        padding: 23px;
       }
     }
 
@@ -306,19 +304,15 @@
 
     @media (max-width: 600px) {
       .site-shell {
-        padding: 22px 6% 18px;
+        padding: 22px 6% 20px;
       }
 
       .wordmark {
         font-size: 21px;
       }
 
-      .menu-link {
-        width: 26px;
-      }
-
       .home-main {
-        padding: 75px 0;
+        padding: 65px 0;
       }
 
       .laptop {
@@ -326,70 +320,78 @@
       }
 
       .screen-frame {
-        padding: 7px 7px 9px;
-        border-radius: 11px 11px 5px 5px;
+        padding: 6px 6px 8px;
+        border-radius: 10px 10px 4px 4px;
       }
 
       .screen {
-        min-height: 290px;
-        padding: 17px 15px;
-      }
-
-      .screen-header .wordmark {
-        font-size: 21px;
-      }
-
-      .screen-content {
-        padding: 35px 0;
-      }
-
-      .hero-title {
-        font-size: clamp(16px, 4.4vw, 21px);
-        margin-bottom: 20px;
-      }
-
-      .disciplines {
-        gap: 10px;
-      }
-
-      .discipline-link {
-        font-size: clamp(10px, 2.8vw, 12px);
-      }
-
-      .laptop-base {
-        height: 12px;
-        width: 112%;
-        margin-left: -6%;
-      }
-
-      .site-footer {
-        font-size: 10px;
-      }
-    }
-
-    /* SMALL MOBILE */
-
-    @media (max-width: 360px) {
-      .site-shell {
-        padding-left: 16px;
-        padding-right: 16px;
-      }
-
-      .screen {
-        min-height: 270px;
-        padding: 14px 12px;
+        aspect-ratio: 1.12 / 1;
+        padding: 15px;
       }
 
       .screen-header .wordmark {
         font-size: 18px;
       }
 
+      .screen-header .menu-link,
+      .screen-header .menu-icon {
+        width: 30px;
+        height: 30px;
+      }
+
+      .screen-content {
+        padding: 28px 0;
+      }
+
       .hero-title {
-        font-size: 16px;
+        font-size: clamp(16px, 4.3vw, 20px);
+        line-height: 1.4;
+        margin-bottom: 17px;
+      }
+
+      .disciplines {
+        gap: 8px;
       }
 
       .discipline-link {
-        font-size: 10px;
+        font-size: clamp(10px, 2.7vw, 12px);
+        gap: 7px;
+      }
+
+      .laptop-base {
+        height: 15px;
+      }
+
+      .site-footer {
+        font-size: 12px;
+        padding-top: 12px;
+      }
+    }
+
+    /* VERY SMALL MOBILE */
+
+    @media (max-width: 360px) {
+      .screen {
+        aspect-ratio: 1 / 1;
+        padding: 12px;
+      }
+
+      .screen-header .wordmark {
+        font-size: 16px;
+      }
+
+      .screen-header .menu-link,
+      .screen-header .menu-icon {
+        width: 27px;
+        height: 27px;
+      }
+
+      .hero-title {
+        font-size: 15px;
+      }
+
+      .discipline-link {
+        font-size: 9px;
       }
     }
 
@@ -397,11 +399,7 @@
 
     @media (min-width: 1400px) {
       .laptop {
-        width: min(850px, 70%);
-      }
-
-      .screen {
-        min-height: 440px;
+        width: min(800px, 70%);
       }
     }
 
@@ -412,7 +410,7 @@
       *::before,
       *::after {
         scroll-behavior: auto !important;
-        transition-duration: 0.01ms !important;
+        transition-duration: .01ms !important;
       }
     }
   </style>
@@ -422,12 +420,9 @@
 
   <div class="site-shell">
 
-    <!-- MAIN HEADER -->
-
     <header class="site-header">
 
-      <a href="/"
-         class="wordmark"
+      <a href="/" class="wordmark"
          aria-label="KONT-ATAK homepage">
         KONT-ATAK
       </a>
@@ -435,14 +430,32 @@
       <a href="/about.html"
          class="menu-link"
          aria-label="About KONT-ATAK">
-        <span></span>
-        <span></span>
-        <span></span>
+
+        <svg class="menu-icon"
+             xmlns="http://www.w3.org/2000/svg"
+             viewBox="0 0 40 40"
+             aria-hidden="true">
+
+          <path d="M8 31V8H31V14H14V31Z"
+                fill="#10243F"/>
+
+          <path d="M22 22L29 29"
+                fill="none"
+                stroke="#315C9B"
+                stroke-width="4"
+                stroke-linecap="round"/>
+
+          <path d="M25 25L33 29L29 33Z"
+                fill="#10243F"
+                stroke="#10243F"
+                stroke-width="1"
+                stroke-linejoin="round"/>
+
+        </svg>
+
       </a>
 
     </header>
-
-    <!-- MAIN LAPTOP COMPOSITION -->
 
     <main class="home-main">
 
@@ -453,12 +466,9 @@
           <section class="screen"
                    aria-label="KONT-ATAK services">
 
-            <!-- LAPTOP SCREEN HEADER -->
-
             <header class="screen-header">
 
-              <a href="/"
-                 class="wordmark"
+              <a href="/" class="wordmark"
                  aria-label="KONT-ATAK homepage">
                 KONT-ATAK
               </a>
@@ -466,14 +476,32 @@
               <a href="/about.html"
                  class="menu-link"
                  aria-label="About KONT-ATAK">
-                <span></span>
-                <span></span>
-                <span></span>
+
+                <svg class="menu-icon"
+                     xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 40 40"
+                     aria-hidden="true">
+
+                  <path d="M8 31V8H31V14H14V31Z"
+                        fill="#10243F"/>
+
+                  <path d="M22 22L29 29"
+                        fill="none"
+                        stroke="#315C9B"
+                        stroke-width="4"
+                        stroke-linecap="round"/>
+
+                  <path d="M25 25L33 29L29 33Z"
+                        fill="#10243F"
+                        stroke="#10243F"
+                        stroke-width="1"
+                        stroke-linejoin="round"/>
+
+                </svg>
+
               </a>
 
             </header>
-
-            <!-- LAPTOP SCREEN CONTENT -->
 
             <div class="screen-content">
 
@@ -485,18 +513,15 @@
               <nav class="disciplines"
                    aria-label="Areas of work">
 
-                <a class="discipline-link"
-                   href="/va.html">
+                <a class="discipline-link" href="/va.html">
                   Vulnerability Assessment
                 </a>
 
-                <a class="discipline-link"
-                   href="/is.html">
+                <a class="discipline-link" href="/is.html">
                   Infrastructure Security
                 </a>
 
-                <a class="discipline-link"
-                   href="/pt.html">
+                <a class="discipline-link" href="/pt.html">
                   Penetration Testing
                 </a>
 
@@ -508,8 +533,6 @@
 
         </div>
 
-        <!-- LAPTOP BASE -->
-
         <div class="laptop-base">
           <div class="trackpad"></div>
         </div>
@@ -517,8 +540,6 @@
       </div>
 
     </main>
-
-    <!-- MAIN PAGE FOOTER -->
 
     <footer class="site-footer">
       © 2026 KONT-ATAK. All rights reserved.
