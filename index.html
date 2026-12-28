@@ -6,7 +6,7 @@
 
   <title>KONT-ATAK - Official Website</title>
   <meta name="description" content="Vulnerability assessment, infrastructure security and penetration testing by KONT-ATAK.">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#FAF9F6">
 
   <link rel="canonical" href="https://kontatak.com/">
@@ -21,16 +21,6 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="KONT-ATAK - Official Website">
   <meta name="twitter:description" content="Vulnerability assessment, infrastructure security and penetration testing by KONT-ATAK.">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "KONT-ATAK",
-    "url": "https://kontatak.com/",
-    "description": "Vulnerability assessment, infrastructure security and penetration testing."
-  }
-  </script>
 
   <style>
     :root {
@@ -65,16 +55,18 @@
 
     a:focus-visible {
       outline: 2px solid var(--cobalt);
-      outline-offset: 6px;
+      outline-offset: 5px;
     }
 
     .site-shell {
       width: 100%;
       min-height: 100vh;
-      padding: 34px 5.5% 25px;
+      padding: 30px 5.5% 22px;
       display: flex;
       flex-direction: column;
     }
+
+    /* HEADER */
 
     .site-header {
       display: flex;
@@ -83,10 +75,10 @@
     }
 
     .wordmark {
-      font-size: 34px;
+      font-size: 27px;
       line-height: 34px;
       font-weight: 700;
-      letter-spacing: -1.8px;
+      letter-spacing: -1.1px;
     }
 
     .menu-link {
@@ -102,51 +94,58 @@
       height: 34px;
     }
 
+    /* MAIN COMPOSITION */
+
     .home-main {
       flex: 1;
-      padding-top: clamp(110px, 17vh, 180px);
-      padding-bottom: 110px;
+      padding-top: clamp(105px, 16vh, 155px);
+      padding-bottom: 100px;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
+      grid-template-columns: 1.2fr 0.8fr;
       gap: 30px;
       align-items: start;
     }
 
     .hero-title {
-      max-width: 760px;
+      max-width: 650px;
       margin: 0;
-      font-size: clamp(48px, 6.3vw, 88px);
-      line-height: 1.06;
-      letter-spacing: -0.065em;
+      font-size: clamp(38px, 4vw, 52px);
+      line-height: 1.15;
+      letter-spacing: -2px;
       font-weight: 600;
     }
 
+    /* AREAS OF WORK */
+
     .disciplines {
-      margin-top: clamp(110px, 16vh, 165px);
+      margin-top: clamp(100px, 15vh, 145px);
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 24px;
+      gap: 21px;
     }
 
     .discipline-link {
       color: var(--cobalt);
-      font-size: clamp(26px, 3.2vw, 43px);
-      line-height: 1.15;
+      font-size: clamp(24px, 2.6vw, 32px);
+      line-height: 1.2;
       font-weight: 500;
-      letter-spacing: -0.045em;
+      letter-spacing: -0.8px;
+      transition: color 150ms ease;
     }
 
     .discipline-link:hover {
       color: var(--navy);
     }
 
+    /* FOOTER */
+
     .site-footer {
-      min-height: 76px;
-      padding: 20px 24px;
+      min-height: 72px;
+      padding: 18px 22px;
       background: var(--stone);
       display: grid;
       grid-template-columns: 1fr auto 1fr;
@@ -154,31 +153,33 @@
     }
 
     .footer-name {
-      font-size: 19px;
+      font-size: 17px;
       font-weight: 700;
-      letter-spacing: -0.6px;
+      letter-spacing: -0.4px;
     }
 
     .footer-copyright {
       grid-column: 2;
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 500;
       text-align: center;
     }
 
+    /* MOBILE */
+
     @media (max-width: 700px) {
       .site-shell {
-        padding: 25px 6% 20px;
+        padding: 24px 6% 18px;
       }
 
       .wordmark {
-        font-size: 30px;
+        font-size: 25px;
         line-height: 34px;
       }
 
       .home-main {
-        padding-top: 115px;
-        padding-bottom: 100px;
+        padding-top: 110px;
+        padding-bottom: 90px;
       }
 
       .hero-grid {
@@ -186,28 +187,30 @@
       }
 
       .hero-title {
-        max-width: 550px;
-        font-size: clamp(46px, 11vw, 66px);
+        max-width: 470px;
+        font-size: clamp(35px, 9vw, 42px);
+        line-height: 1.16;
+        letter-spacing: -1.5px;
       }
 
       .disciplines {
-        margin-top: 105px;
-        gap: 23px;
+        margin-top: 95px;
+        gap: 20px;
       }
 
       .discipline-link {
-        font-size: clamp(26px, 7vw, 37px);
+        font-size: clamp(23px, 6vw, 29px);
       }
 
       .site-footer {
-        min-height: 80px;
-        padding: 17px 13px;
+        min-height: 76px;
+        padding: 15px 13px;
         grid-template-columns: 1fr 1fr;
-        row-gap: 12px;
+        row-gap: 10px;
       }
 
       .footer-name {
-        font-size: 16px;
+        font-size: 15px;
       }
 
       .footer-copyright {
@@ -217,6 +220,12 @@
         text-align: center;
       }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      .discipline-link {
+        transition: none;
+      }
+    }
   </style>
 </head>
 
@@ -224,38 +233,54 @@
   <div class="site-shell">
 
     <header class="site-header">
+
       <a href="/" class="wordmark" aria-label="KONT-ATAK homepage">
         KONT-ATAK
       </a>
 
       <a href="/about.html"
          class="menu-link"
-         aria-label="About KONT-ATAK"
-         title="About KONT-ATAK">
+         aria-label="About KONT-ATAK">
 
-        <svg viewBox="0 0 40 40"
-             xmlns="http://www.w3.org/2000/svg"
-             aria-hidden="true">
-          <path d="M8 31V8H31V14H14V31Z"
-                fill="#10243F"/>
-          <path d="M22 22L29 29"
-                stroke="#315C9B"
-                stroke-width="4"
-                stroke-linecap="square"/>
-          <path d="M25 25L33 29L29 33Z"
-                fill="#10243F"/>
+        <svg
+          viewBox="0 0 40 40"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+
+          <path
+            d="M8 31V8H31V14H14V31Z"
+            fill="#10243F"/>
+
+          <path
+            d="M22 22L29 29"
+            fill="none"
+            stroke="#315C9B"
+            stroke-width="4"
+            stroke-linecap="round"/>
+
+          <path
+            d="M25 25L33 29L29 33Z"
+            fill="#10243F"
+            stroke="#10243F"
+            stroke-width="1"
+            stroke-linejoin="round"/>
+
         </svg>
+
       </a>
+
     </header>
 
     <main class="home-main">
 
       <section class="hero-grid">
+
         <h1 class="hero-title">
           No two environments are quite alike.
         </h1>
 
         <div aria-hidden="true"></div>
+
       </section>
 
       <nav class="disciplines" aria-label="Areas of work">
@@ -277,11 +302,15 @@
     </main>
 
     <footer class="site-footer">
-      <span class="footer-name">KONT-ATAK</span>
+
+      <span class="footer-name">
+        KONT-ATAK
+      </span>
 
       <span class="footer-copyright">
         © 2026 KONT-ATAK. All rights reserved.
       </span>
+
     </footer>
 
   </div>
