@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 70">
+
+  <rect
+    x="12" y="5"
+    width="76" height="49"
+    rx="3"
+    fill="none"
+    stroke="#806C62"
+    stroke-width="3"
+  />
+
+  <text
+    x="50"
+    y="29.5"
+    font-size="9"
+    fill="#806C62"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-weight="600"
+    textLength="53"
+    lengthAdjust="spacingAndGlyphs"
+  >KONT-ATAK</text>
+
+  <path
+    d="M5 62 L12 55 H88 L95 62 Q95 65 91 65 H9 Q5 65 5 62Z"
+    fill="none"
+    stroke="#806C62"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+</svg>
