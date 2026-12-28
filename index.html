@@ -4,51 +4,41 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>KONT-ATAK - Official website</title>
-
-  <meta name="description" content="Discover KONT-ATAK, a cybersecurity company focused on protecting businesses, people and digital assets through dependable security.">
-
+  <title>KONT-ATAK - Official Website</title>
+  <meta name="description" content="Vulnerability assessment, infrastructure security and penetration testing by KONT-ATAK.">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="author" content="KONT-ATAK">
-  <meta name="theme-color" content="#F5F1EC">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FAF9F6">
 
   <link rel="canonical" href="https://kontatak.com/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="apple-touch-icon" href="/favicon.svg">
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KONT-ATAK">
-  <meta property="og:title" content="KONT-ATAK - Official website">
-  <meta property="og:description" content="Protecting businesses, people and digital assets. Discover KONT-ATAK.">
+  <meta property="og:title" content="KONT-ATAK - Official Website">
+  <meta property="og:description" content="Vulnerability assessment, infrastructure security and penetration testing by KONT-ATAK.">
   <meta property="og:url" content="https://kontatak.com/">
-  <meta property="og:locale" content="en_US">
 
-  <!-- Twitter -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="KONT-ATAK - Official website">
-  <meta name="twitter:description" content="Protecting businesses, people and digital assets.">
+  <meta name="twitter:title" content="KONT-ATAK - Official Website">
+  <meta name="twitter:description" content="Vulnerability assessment, infrastructure security and penetration testing by KONT-ATAK.">
 
-  <!-- Structured data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "KONT-ATAK",
     "url": "https://kontatak.com/",
-    "description": "KONT-ATAK is a cybersecurity company focused on protecting businesses, people and digital assets.",
-    "logo": "https://kontatak.com/favicon.svg"
+    "description": "Vulnerability assessment, infrastructure security and penetration testing."
   }
   </script>
 
   <style>
     :root {
-      --porcelain: #F5F1EC;
-      --mushroom: #B5A69A;
-      --soft-brown: #806C62;
-      --light-stone: #E8E1D8;
-      --white: #FFFFFF;
+      --navy: #10243F;
+      --ivory: #FAF9F6;
+      --cobalt: #315C9B;
+      --stone: #E9E7E1;
+      --red: #A94B42;
     }
 
     * {
@@ -56,254 +46,242 @@
     }
 
     html {
-      scroll-behavior: smooth;
+      min-height: 100%;
     }
 
     body {
       margin: 0;
-      background: var(--porcelain);
-      color: var(--soft-brown);
+      min-height: 100vh;
+      background: var(--ivory);
+      color: var(--navy);
       font-family: Arial, Helvetica, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
 
     a {
       color: inherit;
+      text-decoration: none;
     }
 
-    .page {
+    a:focus-visible {
+      outline: 2px solid var(--cobalt);
+      outline-offset: 6px;
+    }
+
+    .site-shell {
+      width: 100%;
       min-height: 100vh;
+      padding: 34px 5.5% 25px;
       display: flex;
       flex-direction: column;
     }
 
-    .header {
-      width: 100%;
-      padding: 28px 7%;
-    }
-
-    .header-inner {
-      max-width: 1280px;
-      margin: 0 auto;
+    .site-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
     }
 
     .wordmark {
-      margin: 0;
-      color: var(--soft-brown);
-      font-size: 28px;
-      line-height: 1;
+      font-size: 34px;
+      line-height: 34px;
       font-weight: 700;
-      letter-spacing: -1.1px;
+      letter-spacing: -1.8px;
     }
 
-    .laptop-link {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      height: 28px;
-      width: 40px;
-      color: var(--soft-brown);
-      text-decoration: none;
-      transition: opacity 0.2s ease;
-    }
-
-    .laptop-link:hover {
-      opacity: 0.65;
-    }
-
-    .laptop-link svg {
+    .menu-link {
+      width: 34px;
+      height: 34px;
+      flex: 0 0 34px;
       display: block;
-      width: 40px;
-      height: 28px;
     }
 
-    .laptop-link:focus-visible {
-      outline: 2px solid var(--mushroom);
-      outline-offset: 5px;
-      border-radius: 3px;
+    .menu-link svg {
+      display: block;
+      width: 34px;
+      height: 34px;
     }
 
-    main {
+    .home-main {
       flex: 1;
-      width: 100%;
+      padding-top: clamp(110px, 17vh, 180px);
+      padding-bottom: 110px;
     }
 
-    .hero {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 125px 7% 135px;
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 30px;
+      align-items: start;
     }
 
-    .hero h2 {
-      max-width: 720px;
-      margin: 0 0 24px;
-      color: var(--soft-brown);
-      font-size: clamp(38px, 6vw, 66px);
-      line-height: 1.13;
-      font-weight: 500;
-      letter-spacing: -2.2px;
-    }
-
-    .hero p {
-      max-width: 570px;
+    .hero-title {
+      max-width: 760px;
       margin: 0;
-      color: var(--soft-brown);
-      font-size: 17px;
-      line-height: 1.8;
+      font-size: clamp(48px, 6.3vw, 88px);
+      line-height: 1.06;
+      letter-spacing: -0.065em;
+      font-weight: 600;
     }
 
-    .statement {
-      background: var(--light-stone);
-      padding: 75px 7%;
+    .disciplines {
+      margin-top: clamp(110px, 16vh, 165px);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
     }
 
-    .statement-inner {
-      max-width: 1280px;
-      margin: 0 auto;
-    }
-
-    .statement h3 {
-      margin: 0;
-      color: var(--soft-brown);
-      font-size: clamp(25px, 3vw, 36px);
+    .discipline-link {
+      color: var(--cobalt);
+      font-size: clamp(26px, 3.2vw, 43px);
+      line-height: 1.15;
       font-weight: 500;
-      letter-spacing: -0.7px;
+      letter-spacing: -0.045em;
     }
 
-    .footer {
-      padding: 25px 7%;
+    .discipline-link:hover {
+      color: var(--navy);
+    }
+
+    .site-footer {
+      min-height: 76px;
+      padding: 20px 24px;
+      background: var(--stone);
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+    }
+
+    .footer-name {
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.6px;
+    }
+
+    .footer-copyright {
+      grid-column: 2;
+      font-size: 12px;
+      font-weight: 500;
       text-align: center;
     }
 
-    .footer p {
-      margin: 0;
-      color: var(--soft-brown);
-      font-size: 12px;
-      line-height: 1.6;
-    }
-
-    @media (max-width: 600px) {
-      .header {
-        padding: 25px 6%;
+    @media (max-width: 700px) {
+      .site-shell {
+        padding: 25px 6% 20px;
       }
 
       .wordmark {
-        font-size: 25px;
+        font-size: 30px;
+        line-height: 34px;
       }
 
-      .laptop-link {
-        height: 25px;
-        width: 36px;
+      .home-main {
+        padding-top: 115px;
+        padding-bottom: 100px;
       }
 
-      .laptop-link svg {
-        width: 36px;
-        height: 25px;
+      .hero-grid {
+        grid-template-columns: 1fr;
       }
 
-      .hero {
-        padding: 105px 7% 110px;
+      .hero-title {
+        max-width: 550px;
+        font-size: clamp(46px, 11vw, 66px);
       }
 
-      .hero h2 {
-        letter-spacing: -1.3px;
+      .disciplines {
+        margin-top: 105px;
+        gap: 23px;
       }
 
-      .hero p {
+      .discipline-link {
+        font-size: clamp(26px, 7vw, 37px);
+      }
+
+      .site-footer {
+        min-height: 80px;
+        padding: 17px 13px;
+        grid-template-columns: 1fr 1fr;
+        row-gap: 12px;
+      }
+
+      .footer-name {
         font-size: 16px;
       }
 
-      .statement {
-        padding: 55px 7%;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      * {
-        transition: none !important;
+      .footer-copyright {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        font-size: 10px;
+        text-align: center;
       }
     }
   </style>
 </head>
 
 <body>
-  <div class="page">
+  <div class="site-shell">
 
-    <header class="header">
-      <div class="header-inner">
+    <header class="site-header">
+      <a href="/" class="wordmark" aria-label="KONT-ATAK homepage">
+        KONT-ATAK
+      </a>
 
-        <h1 class="wordmark">KONT-ATAK</h1>
+      <a href="/about.html"
+         class="menu-link"
+         aria-label="About KONT-ATAK"
+         title="About KONT-ATAK">
 
-        <!-- Laptop icon linking to About -->
-        <a
-          class="laptop-link"
-          href="/about.html"
-          aria-label="About KONT-ATAK"
-          title="About KONT-ATAK"
-        >
-          <svg viewBox="0 0 100 70"
-               xmlns="http://www.w3.org/2000/svg"
-               aria-hidden="true">
-
-            <rect
-              x="12" y="5"
-              width="76" height="49"
-              rx="3"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.4"
-            />
-
-            <text
-              x="50"
-              y="29.5"
-              font-size="9"
-              fill="currentColor"
-              text-anchor="middle"
-              dominant-baseline="middle"
-              font-weight="600"
-              textLength="53"
-              lengthAdjust="spacingAndGlyphs"
-            >KONT-ATAK</text>
-
-            <path
-              d="M5 62 L12 55 H88 L95 62 Q95 65 91 65 H9 Q5 65 5 62Z"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.4"
-              stroke-linejoin="round"
-            />
-          </svg>
-        </a>
-
-      </div>
+        <svg viewBox="0 0 40 40"
+             xmlns="http://www.w3.org/2000/svg"
+             aria-hidden="true">
+          <path d="M8 31V8H31V14H14V31Z"
+                fill="#10243F"/>
+          <path d="M22 22L29 29"
+                stroke="#315C9B"
+                stroke-width="4"
+                stroke-linecap="square"/>
+          <path d="M25 25L33 29L29 33Z"
+                fill="#10243F"/>
+        </svg>
+      </a>
     </header>
 
-    <main>
-      <section class="hero">
-        <h2>Security you can rely on.</h2>
+    <main class="home-main">
 
-        <p>
-          Protecting businesses, people and digital assets.
-        </p>
+      <section class="hero-grid">
+        <h1 class="hero-title">
+          No two environments are quite alike.
+        </h1>
+
+        <div aria-hidden="true"></div>
       </section>
 
-      <section class="statement">
-        <div class="statement-inner">
-          <h3>Protection that matters.</h3>
-        </div>
-      </section>
+      <nav class="disciplines" aria-label="Areas of work">
+
+        <a class="discipline-link" href="/va.html">
+          Vulnerability Assessment
+        </a>
+
+        <a class="discipline-link" href="/is.html">
+          Infrastructure Security
+        </a>
+
+        <a class="discipline-link" href="/pt.html">
+          Penetration Testing
+        </a>
+
+      </nav>
+
     </main>
 
-    <footer class="footer">
-      <p>© 2026 KONT-ATAK. All rights reserved.</p>
+    <footer class="site-footer">
+      <span class="footer-name">KONT-ATAK</span>
+
+      <span class="footer-copyright">
+        © 2026 KONT-ATAK. All rights reserved.
+      </span>
     </footer>
 
   </div>
