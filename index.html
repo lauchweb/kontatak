@@ -91,7 +91,7 @@
       letter-spacing: -0.8px;
     }
 
-    /* GEOMETRIC MENU */
+    /* ORIGINAL GEOMETRIC MENU SVG */
 
     .menu-link {
       width: 34px;
@@ -106,11 +106,6 @@
       display: block;
       width: 34px;
       height: 34px;
-      transition: transform 180ms ease;
-    }
-
-    .menu-link:hover .menu-icon {
-      transform: translate(2px, -2px);
     }
 
     /* MAIN COMPOSITION */
@@ -127,24 +122,28 @@
     /* LAPTOP */
 
     .laptop {
-      width: min(740px, 100%);
+      width: min(760px, 100%);
       margin: 0 auto;
-      filter: drop-shadow(0 18px 22px rgba(16,36,63,.07));
+      filter: drop-shadow(0 22px 20px rgba(16,36,63,.10));
     }
 
-    /* SCREEN FRAME */
+    /* METALLIC SCREEN FRAME */
 
     .screen-frame {
       position: relative;
-      padding: 8px 8px 10px;
+      padding: 10px 10px 12px;
       background: linear-gradient(
-        135deg,
-        #B9BAB3 0%,
-        #777E79 45%,
-        #A8AAA2 100%
+        110deg,
+        #C5C6BF 0%,
+        #858A83 35%,
+        #B8B9B1 70%,
+        #858A83 100%
       );
       border: 1px solid #92958D;
-      border-radius: 15px 15px 5px 5px;
+      border-radius: 16px 16px 5px 5px;
+      box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.65),
+        0 3px 7px rgba(16,36,63,.08);
     }
 
     /* DISPLAY */
@@ -206,28 +205,16 @@
     }
 
     .discipline-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
+      display: inline-block;
       color: var(--cobalt);
       font-family: monospace;
       font-size: clamp(12px, 1.2vw, 14px);
       line-height: 1.5;
-      transition: color 160ms ease, transform 160ms ease;
-    }
-
-    .discipline-link::before {
-      content: "";
-      width: 3px;
-      height: 12px;
-      flex-shrink: 0;
-      border-radius: 2px;
-      background: var(--cobalt);
+      transition: color 160ms ease;
     }
 
     .discipline-link:hover {
       color: var(--navy);
-      transform: translateX(4px);
     }
 
     /* LAPTOP BASE */
@@ -235,19 +222,21 @@
     .laptop-base {
       position: relative;
       width: 112%;
-      height: 23px;
+      height: 25px;
       margin: 0 -6%;
       background: linear-gradient(
         180deg,
-        #F9F9F5 0%,
-        #DADBD3 38%,
-        #B9BAB2 75%,
-        #969991 100%
+        #FAF9F6 0%,
+        #E9E7E1 30%,
+        #C6C7BF 72%,
+        #9C9F98 100%
       );
-      border: 1px solid #B3B5AD;
+      border: 1px solid #B8BAB2;
       border-top: none;
       border-radius: 0 0 48% 48%;
-      box-shadow: 0 9px 15px rgba(16,36,63,.09);
+      box-shadow:
+        inset 0 1px 2px rgba(255,255,255,.8),
+        0 9px 16px rgba(16,36,63,.10);
     }
 
     .laptop-base::before {
@@ -267,10 +256,10 @@
       left: 39%;
       width: 22%;
       height: 9px;
-      border: 1px solid #B3B5AD;
+      border: 1px solid #A9AAA2;
       border-top: none;
       border-radius: 0 0 5px 5px;
-      background: rgba(250,249,246,.18);
+      background: rgba(250,249,246,.2);
     }
 
     /* FOOTER */
@@ -335,8 +324,8 @@
 
       .screen-header .menu-link,
       .screen-header .menu-icon {
-        width: 30px;
-        height: 30px;
+        width: 34px;
+        height: 34px;
       }
 
       .screen-content {
@@ -355,7 +344,6 @@
 
       .discipline-link {
         font-size: clamp(10px, 2.7vw, 12px);
-        gap: 7px;
       }
 
       .laptop-base {
@@ -382,8 +370,8 @@
 
       .screen-header .menu-link,
       .screen-header .menu-icon {
-        width: 27px;
-        height: 27px;
+        width: 34px;
+        height: 34px;
       }
 
       .hero-title {
@@ -420,6 +408,8 @@
 
   <div class="site-shell">
 
+    <!-- MAIN HEADER -->
+
     <header class="site-header">
 
       <a href="/" class="wordmark"
@@ -431,31 +421,37 @@
          class="menu-link"
          aria-label="About KONT-ATAK">
 
-        <svg class="menu-icon"
-             xmlns="http://www.w3.org/2000/svg"
-             viewBox="0 0 40 40"
-             aria-hidden="true">
+        <svg
+          class="menu-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 40 40"
+          aria-hidden="true">
 
-          <path d="M8 31V8H31V14H14V31Z"
-                fill="#10243F"/>
+          <path
+            d="M8 31V8H31V14H14V31Z"
+            fill="#10243F"/>
 
-          <path d="M22 22L29 29"
-                fill="none"
-                stroke="#315C9B"
-                stroke-width="4"
-                stroke-linecap="round"/>
+          <path
+            d="M22 22L29 29"
+            fill="none"
+            stroke="#315C9B"
+            stroke-width="4"
+            stroke-linecap="round"/>
 
-          <path d="M25 25L33 29L29 33Z"
-                fill="#10243F"
-                stroke="#10243F"
-                stroke-width="1"
-                stroke-linejoin="round"/>
+          <path
+            d="M25 25L33 29L29 33Z"
+            fill="#10243F"
+            stroke="#10243F"
+            stroke-width="1"
+            stroke-linejoin="round"/>
 
         </svg>
 
       </a>
 
     </header>
+
+    <!-- MAIN LAPTOP -->
 
     <main class="home-main">
 
@@ -466,9 +462,12 @@
           <section class="screen"
                    aria-label="KONT-ATAK services">
 
+            <!-- LAPTOP HEADER -->
+
             <header class="screen-header">
 
-              <a href="/" class="wordmark"
+              <a href="/"
+                 class="wordmark"
                  aria-label="KONT-ATAK homepage">
                 KONT-ATAK
               </a>
@@ -477,31 +476,37 @@
                  class="menu-link"
                  aria-label="About KONT-ATAK">
 
-                <svg class="menu-icon"
-                     xmlns="http://www.w3.org/2000/svg"
-                     viewBox="0 0 40 40"
-                     aria-hidden="true">
+                <svg
+                  class="menu-icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 40 40"
+                  aria-hidden="true">
 
-                  <path d="M8 31V8H31V14H14V31Z"
-                        fill="#10243F"/>
+                  <path
+                    d="M8 31V8H31V14H14V31Z"
+                    fill="#10243F"/>
 
-                  <path d="M22 22L29 29"
-                        fill="none"
-                        stroke="#315C9B"
-                        stroke-width="4"
-                        stroke-linecap="round"/>
+                  <path
+                    d="M22 22L29 29"
+                    fill="none"
+                    stroke="#315C9B"
+                    stroke-width="4"
+                    stroke-linecap="round"/>
 
-                  <path d="M25 25L33 29L29 33Z"
-                        fill="#10243F"
-                        stroke="#10243F"
-                        stroke-width="1"
-                        stroke-linejoin="round"/>
+                  <path
+                    d="M25 25L33 29L29 33Z"
+                    fill="#10243F"
+                    stroke="#10243F"
+                    stroke-width="1"
+                    stroke-linejoin="round"/>
 
                 </svg>
 
               </a>
 
             </header>
+
+            <!-- LAPTOP CONTENT -->
 
             <div class="screen-content">
 
@@ -513,15 +518,18 @@
               <nav class="disciplines"
                    aria-label="Areas of work">
 
-                <a class="discipline-link" href="/va.html">
+                <a class="discipline-link"
+                   href="/va.html">
                   Vulnerability Assessment
                 </a>
 
-                <a class="discipline-link" href="/is.html">
+                <a class="discipline-link"
+                   href="/is.html">
                   Infrastructure Security
                 </a>
 
-                <a class="discipline-link" href="/pt.html">
+                <a class="discipline-link"
+                   href="/pt.html">
                   Penetration Testing
                 </a>
 
@@ -533,6 +541,8 @@
 
         </div>
 
+        <!-- LAPTOP BASE -->
+
         <div class="laptop-base">
           <div class="trackpad"></div>
         </div>
@@ -540,6 +550,8 @@
       </div>
 
     </main>
+
+    <!-- FOOTER -->
 
     <footer class="site-footer">
       © 2026 KONT-ATAK. All rights reserved.
